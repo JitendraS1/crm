@@ -1,0 +1,9 @@
+{
+  "name": "LandERP ULTRA PRO",
+  "short_name": "LandERP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EDEDCE",
+  "theme_color": "#0C2C55",
+  "icons": []
+}
